@@ -1,4 +1,4 @@
-# Names are kept as-is.
+# Names are kept as-is
 
 LinkML suggests adhering to a Python-like naming convention, and I've noticed that some generators do not like it when names don't conform to that standard.
 
