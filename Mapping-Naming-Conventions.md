@@ -27,7 +27,7 @@ For example, if I have a slot named `PowerSystemResource` with range `PowerSyste
 
 Such bugs or inaccuracies can turn up from time to time, so it may make sense to convert names to a safer form that is least likely to cause issues with generators.
 
-### How to deal with these challenges.
+### How to deal with these challenges
 
 LinkML generators already take their responsibility in mapping names to names which are valid and conformant with respect to the physical language. So, if problems arise due to the naming our LinkML schema, the generator in question apparently does not do the name conversion properly so this preferably involves enhancing the generator code.
 
