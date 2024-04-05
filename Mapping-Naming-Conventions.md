@@ -26,3 +26,7 @@ The only issue that can sometimes arise is that generators don't (properly or at
 For example, if I have a slot named `PowerSystemResource` with range `PowerSystemResource`, the generator `gen-pydantic` will create a field `PowerSystemResource: PowerSystemResource`, causing an invalid Pydantic schema since field names and their type hints aren't allowed to be named equally.
 
 Such bugs or inaccuracies can turn up from time to time, so it may make sense to convert names to a safer form that is least likely to cause issues with generators.
+
+#### How to deal with these challenges.
+
+LinkML generators already take their responsibility in mapping names to names which are valid and conformant with respect to the physical language. So, if problems arise due to the naming our LinkML schema, the generator in question apparently does not do the name conversion properly so this preferably involves enhancing the generator code. Another option is to transform the LinkML schema such that it has the desired names just-in-time, right before you generate the physical schema from it. Tools such as `yq` and [`linkml-transformer`](https://github.com/linkml/linkml-transformer) could be considered.
