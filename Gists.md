@@ -1,5 +1,5 @@
 #### Filter non-normative package
-Elegant way to filter non-normative package:
+Elegant way to filter non-normative packages:
 
 ```python
 def is_normative_package(qname: str):
