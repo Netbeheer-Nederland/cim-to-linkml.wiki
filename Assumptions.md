@@ -1,4 +1,4 @@
 # Assumptions
 
-* Inside a package, class names are unique, i.e. a name identifies a class
-  * There are very few exceptions, for which the occurrence with the lowest object ID in the database is selected. The others are skipped. Whenever this happens it is logged.
+* Every row in `t_package` is considered a package, even if the object type in the `t_object` table is `Class`.
+  * `StandardModels` (ID 61) is an example of a package that has `Object_Type = Class`, which seems odd.
