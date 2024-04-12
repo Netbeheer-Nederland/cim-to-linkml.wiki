@@ -18,12 +18,7 @@ def is_normative_package(qname: str):
 
 ```python
 merge_dict = partial(reduce, or_)
-
 gen_class_with_deps = partial(_gen_class_with_deps, uml_project=uml_project)
 
-try:
-    classes, enums = map(merge_dict, zip(*map(gen_class_with_deps, uml_classes)))
-except ValueError:
-    classes, enums = {}, {}
-
+classes, enums = tuple(map(merge_dict, zip(*map(gen_class_with_deps, uml_classes)))) or ({}, {})
 ```
